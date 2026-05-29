@@ -1,0 +1,267 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c302160034b5464effcf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "claude_visualizer_interface__py",
+					"jsonFile" : "directory-claude_visualizer_interface__py-b8ea9a45949c114edc7a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "claude_visualizer_interface__rs",
+					"jsonFile" : "directory-claude_visualizer_interface__rs-263f02a4bf2cb8af2e81.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__rs",
+					"targetIndexes" : 
+					[
+						14
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "claude_visualizer_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_claude_visualizer_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_claude_visualizer_interface_egg-d42078b39f9df4d8cd7f.json",
+					"name" : "ament_cmake_python_build_claude_visualizer_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_claude_visualizer_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_claude_visualizer_interface-9f793b55ab2a72a77f47.json",
+					"name" : "ament_cmake_python_copy_claude_visualizer_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface-0108b0208ad42898c23e.json",
+					"name" : "claude_visualizer_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__cpp-d233c236b044086ef854.json",
+					"name" : "claude_visualizer_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "claude_visualizer_interface__py::@becc4d094a8118461d91",
+					"jsonFile" : "target-claude_visualizer_interface__py-ad38fc95b9b0b52b48d0.json",
+					"name" : "claude_visualizer_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_generator_c-6f34efcc9f6031b7d3e2.json",
+					"name" : "claude_visualizer_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_generator_py-15d7df645e5a34c7c396.json",
+					"name" : "claude_visualizer_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_generator_type_description-f2faa3efc188df6e2a51.json",
+					"name" : "claude_visualizer_interface__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_c-1ebfcc7509d07ac8ebfe.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_cpp-b5a38f42ff573a1da7c4.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_fastrtps_c-6630be58ec69cbe759ad.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp-29cc9427ace555368ef0.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_introspection_c-7d014b063c5d0060e6f9.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface__rosidl_typesupport_introspection_cpp-4f495ccdb70a2713358a.json",
+					"name" : "claude_visualizer_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "claude_visualizer_interface__rs::@5c5122b29278f072cbca",
+					"jsonFile" : "target-claude_visualizer_interface__rs-e6ee2b3312cf83906a74.json",
+					"name" : "claude_visualizer_interface__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface_s__rosidl_typesupport_c-b847782198f6b83d8021.json",
+					"name" : "claude_visualizer_interface_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c-5e4f6dd37ef29a449535.json",
+					"name" : "claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface_s__rosidl_typesupport_introspection_c-5e660e7b89bca3020059.json",
+					"name" : "claude_visualizer_interface_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "claude_visualizer_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-claude_visualizer_interface_uninstall-aad126ae256143188745.json",
+					"name" : "claude_visualizer_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-9d5040bd078414181e99.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface",
+		"source" : "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

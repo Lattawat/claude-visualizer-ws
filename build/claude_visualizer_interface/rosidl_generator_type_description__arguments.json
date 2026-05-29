@@ -1,0 +1,17 @@
+{
+  "package_name": "claude_visualizer_interface",
+  "output_dir": "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_generator_type_description/claude_visualizer_interface",
+  "idl_tuples": [
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:msg/EncoderRaw.idl",
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:msg/EncoderState.idl",
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:msg/EventTrigger.idl",
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:msg/ActualStates.idl",
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:msg/ExperimentEval.idl",
+    "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_adapter/claude_visualizer_interface:srv/UpdateCriteria.idl"
+  ],
+  "include_paths": [
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

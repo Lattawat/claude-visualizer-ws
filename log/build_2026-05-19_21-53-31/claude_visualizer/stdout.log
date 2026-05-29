@@ -1,0 +1,84 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /home/tian/Projects/claude_visualizer_ws/.venv/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclpy: 7.1.11 (/opt/ros/jazzy/share/rclpy/cmake)
+-- Configuring done (1.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer
+[ 50%] [32mBuilding CXX object CMakeFiles/cpp_node_test.dir/src/cpp_node.cpp.o[0m
+[ 50%] Built target ament_cmake_python_copy_claude_visualizer
+running egg_info
+creating claude_visualizer.egg-info
+writing claude_visualizer.egg-info/PKG-INFO
+writing dependency_links to claude_visualizer.egg-info/dependency_links.txt
+writing top-level names to claude_visualizer.egg-info/top_level.txt
+writing manifest file 'claude_visualizer.egg-info/SOURCES.txt'
+[100%] [32m[1mLinking CXX executable cpp_node_test[0m
+reading manifest file 'claude_visualizer.egg-info/SOURCES.txt'
+writing manifest file 'claude_visualizer.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_claude_visualizer_egg
+[100%] Built target cpp_node_test
+-- Install configuration: ""
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/pythonpath.sh
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/pythonpath.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/PKG-INFO
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/__init__.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/utils.py
+Listing '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer'...
+Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/__init__.py'...
+Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/utils.py'...
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/mock_encoder.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/Kalman_filter.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/web_visualizer.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/mock_robot_controller.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/cpp_node_test
+-- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/cpp_node_test" to ""
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/config
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/config/params.yaml
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/launch
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/launch/bringup.launch.py
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/style.css
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/index.html
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/app.js
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/package_run_dependencies/claude_visualizer
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/parent_prefix_path/claude_visualizer
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/ament_prefix_path.sh
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/ament_prefix_path.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/path.sh
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/path.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.bash
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.sh
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.zsh
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/packages/claude_visualizer
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/cmake/claude_visualizerConfig.cmake
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/cmake/claude_visualizerConfig-version.cmake
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.xml

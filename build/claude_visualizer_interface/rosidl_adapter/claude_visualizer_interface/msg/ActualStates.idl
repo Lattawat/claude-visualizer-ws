@@ -1,0 +1,35 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from claude_visualizer_interface/msg/ActualStates.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module claude_visualizer_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "Actual robot state telemetry." "\n"
+      "Phase 2: produced by mock_robot_controller.py via LSL and bridged into ROS 2 by" "\n"
+      "web_visualizer. Fields can be extended as the robot controller scope grows.")
+    struct ActualStates {
+      @verbatim (language="comment", text=
+        "timestamp assigned by the source / bridge")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "Actual states (measured / computed by the controller)" "\n"
+        "actual position")
+      @unit (value="rad or m")
+      double actual_position;
+
+      @verbatim (language="comment", text=
+        "actual velocity")
+      @unit (value="rad/s or m/s")
+      double actual_velocity;
+
+      @verbatim (language="comment", text=
+        "actual acceleration")
+      @unit (value="rad/s² or m/s²")
+      double actual_acceleration;
+    };
+  };
+};

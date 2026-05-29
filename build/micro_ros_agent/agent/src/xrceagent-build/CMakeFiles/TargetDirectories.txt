@@ -1,0 +1,7 @@
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/microxrcedds_agent.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/edit_cache.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/rebuild_cache.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/list_install_components.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install/local.dir
+/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent/agent/src/xrceagent-build/CMakeFiles/install/strip.dir

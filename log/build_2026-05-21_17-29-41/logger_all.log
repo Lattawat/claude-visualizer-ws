@@ -1,0 +1,707 @@
+[0.134s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.134s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7597e2b8d940>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7597e2cae4b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7597e2cae4b0>>, mixin_verb=('build',))
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.185s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tian/Projects/claude_visualizer_ws'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'ros'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['cmake', 'python']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'cmake'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'python'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extensions ['python_setup_py']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher) by extension 'python_setup_py'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'ros'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['cmake', 'python']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'cmake'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'python'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extensions ['python_setup_py']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages) by extension 'python_setup_py'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extension 'colcon_meta'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/extra_packages/claude_visualizer_interface) by extension 'ros'
+[0.229s] DEBUG:colcon.colcon_core.package_identification:Package 'encoder_data_publisher/extra_packages/claude_visualizer_interface' with type 'ros.ament_cmake' and name 'claude_visualizer_interface'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'python'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extensions ['python_setup_py']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/include) by extension 'python_setup_py'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'ros'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['cmake', 'python']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'cmake'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'python'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extensions ['python_setup_py']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/lib) by extension 'python_setup_py'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['ignore', 'ignore_ament_install']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'ignore'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'ros'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['cmake', 'python']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'cmake'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'python'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extensions ['python_setup_py']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/src) by extension 'python_setup_py'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['ignore', 'ignore_ament_install']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'ignore'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'ignore_ament_install'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['colcon_pkg']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'colcon_pkg'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['colcon_meta']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'colcon_meta'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['ros']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'ros'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['cmake', 'python']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'cmake'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'python'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extensions ['python_setup_py']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(encoder_data_publisher/test) by extension 'python_setup_py'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/claude_visualizer) by extension 'ros'
+[0.235s] DEBUG:colcon.colcon_core.package_identification:Package 'src/claude_visualizer' with type 'ros.ament_cmake' and name 'claude_visualizer'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ignore_ament_install'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['colcon_pkg']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'colcon_pkg'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['colcon_meta']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'colcon_meta'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['ros']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'src/micro_ros_setup' with type 'ros.ament_cmake' and name 'micro_ros_setup'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['colcon_pkg']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'python_setup_py'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/drive_base/drive_base_msgs) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uros/drive_base/drive_base_msgs' with type 'ros.ament_cmake' and name 'drive_base_msgs'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'python'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['python_setup_py']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'python_setup_py'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ros'
+[0.242s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uros/micro-ROS-Agent/micro_ros_agent' with type 'ros.ament_cmake' and name 'micro_ros_agent'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ros'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['cmake', 'python']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'cmake'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'python'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['python_setup_py']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'python_setup_py'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ros'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['cmake', 'python']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'cmake'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'python'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['python_setup_py']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'python_setup_py'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ros'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['cmake', 'python']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'cmake'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'python'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['python_setup_py']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'python_setup_py'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uros/micro_ros_msgs' with type 'ros.ament_cmake' and name 'micro_ros_msgs'
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.281s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/tian/Projects/claude_visualizer_ws/install
+[0.283s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 352 installed packages in /opt/ros/jazzy
+[0.285s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.342s] DEBUG:colcon.colcon_core.verb:Building package 'claude_visualizer_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface', 'symlink_install': False, 'test_result_base': None}
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_args' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_target' from command line to 'None'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.342s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'drive_base_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'drive_base_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/src/uros/drive_base/drive_base_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.343s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.343s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/src/uros/micro_ros_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_target' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_clean_first' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_force_configure' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'ament_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.344s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_setup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/src/micro_ros_setup', 'symlink_install': False, 'test_result_base': None}
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_target' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_clean_cache' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_clean_first' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'cmake_force_configure' from command line to 'False'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'ament_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.344s] Level 5:colcon.colcon_core.verb:set package 'claude_visualizer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.344s] DEBUG:colcon.colcon_core.verb:Building package 'claude_visualizer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/src/claude_visualizer', 'symlink_install': False, 'test_result_base': None}
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_args' from command line to 'None'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target' from command line to 'None'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.345s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.345s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent', 'merge_install': False, 'path': '/home/tian/Projects/claude_visualizer_ws/src/uros/micro-ROS-Agent/micro_ros_agent', 'symlink_install': False, 'test_result_base': None}
+[0.345s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.347s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.347s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface' with build type 'ament_cmake'
+[0.347s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface'
+[0.350s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.350s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.350s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.356s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/src/uros/micro_ros_msgs' with build type 'ament_cmake'
+[0.356s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/src/uros/micro_ros_msgs'
+[0.356s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.357s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.362s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/src/uros/drive_base/drive_base_msgs' with build type 'ament_cmake'
+[0.362s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/src/uros/drive_base/drive_base_msgs'
+[0.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.369s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/src/micro_ros_setup' with build type 'ament_cmake'
+[0.369s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/src/micro_ros_setup'
+[0.369s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.369s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.383s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface -- -j16 -l16
+[0.389s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs -- -j16 -l16
+[0.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs -- -j16 -l16
+[0.399s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup -- -j16 -l16
+[0.468s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup -- -j16 -l16
+[0.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup
+[0.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_setup)
+[0.525s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup' for CMake module files
+[0.531s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup' for CMake config files
+[0.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_setup', 'cmake_prefix_path')
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.ps1'
+[0.533s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.dsv'
+[0.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.sh'
+[0.536s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_setup
+[0.539s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/bin'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib/pkgconfig/micro_ros_setup.pc'
+[0.540s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib/python3.12/site-packages'
+[0.541s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/bin'
+[0.542s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.ps1'
+[0.545s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv'
+[0.547s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.sh'
+[0.549s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.bash'
+[0.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.zsh'
+[0.551s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/colcon-core/packages/micro_ros_setup)
+[0.553s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_setup)
+[0.553s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup' for CMake module files
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup' for CMake config files
+[0.555s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_setup', 'cmake_prefix_path')
+[0.556s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.ps1'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.dsv'
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.sh'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/bin'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib/pkgconfig/micro_ros_setup.pc'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/lib/python3.12/site-packages'
+[0.560s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/bin'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.ps1'
+[0.562s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv'
+[0.563s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.sh'
+[0.564s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.bash'
+[0.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/micro_ros_setup/package.zsh'
+[0.565s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup/share/colcon-core/packages/micro_ros_setup)
+[1.052s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface -- -j16 -l16
+[1.054s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface
+[1.072s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs -- -j16 -l16
+[1.080s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs
+[1.083s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs -- -j16 -l16
+[1.084s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs
+[1.148s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(claude_visualizer_interface)
+[1.148s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface' for CMake module files
+[1.149s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface
+[1.150s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface' for CMake config files
+[1.151s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'cmake_prefix_path')
+[1.151s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.ps1'
+[1.152s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.dsv'
+[1.153s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.sh'
+[1.154s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib'
+[1.154s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'ld_library_path_lib')
+[1.155s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.ps1'
+[1.155s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.dsv'
+[1.156s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.sh'
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/bin'
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/pkgconfig/claude_visualizer_interface.pc'
+[1.157s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages'
+[1.158s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'pythonpath')
+[1.158s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.ps1'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.dsv'
+[1.159s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.sh'
+[1.160s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/bin'
+[1.161s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.ps1'
+[1.163s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.dsv'
+[1.166s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.sh'
+[1.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.bash'
+[1.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.zsh'
+[1.169s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/colcon-core/packages/claude_visualizer_interface)
+[1.170s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(claude_visualizer_interface)
+[1.171s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface' for CMake module files
+[1.172s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface' for CMake config files
+[1.175s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'cmake_prefix_path')
+[1.176s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.ps1'
+[1.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.dsv'
+[1.178s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/cmake_prefix_path.sh'
+[1.179s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib'
+[1.179s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'ld_library_path_lib')
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.ps1'
+[1.180s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.dsv'
+[1.181s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/ld_library_path_lib.sh'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/bin'
+[1.182s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/pkgconfig/claude_visualizer_interface.pc'
+[1.183s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages'
+[1.183s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer_interface', 'pythonpath')
+[1.183s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.ps1'
+[1.184s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.dsv'
+[1.185s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/hook/pythonpath.sh'
+[1.186s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/bin'
+[1.187s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.ps1'
+[1.188s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.dsv'
+[1.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.sh'
+[1.190s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.bash'
+[1.191s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.zsh'
+[1.192s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/colcon-core/packages/claude_visualizer_interface)
+[1.192s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/src/claude_visualizer' with build type 'ament_cmake'
+[1.193s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/src/claude_visualizer'
+[1.193s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.193s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.200s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[1.200s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs' for CMake module files
+[1.201s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs
+[1.202s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs' for CMake config files
+[1.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[1.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.203s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[1.204s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib'
+[1.205s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.205s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[1.207s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/bin'
+[1.207s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[1.207s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages'
+[1.208s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'pythonpath')
+[1.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.ps1'
+[1.208s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.dsv'
+[1.209s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.sh'
+[1.210s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/bin'
+[1.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[1.211s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[1.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[1.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[1.213s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[1.213s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[1.214s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[1.214s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs' for CMake module files
+[1.215s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs' for CMake config files
+[1.216s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[1.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[1.217s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[1.217s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[1.218s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib'
+[1.218s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[1.218s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[1.218s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[1.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[1.220s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/bin'
+[1.220s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[1.220s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages'
+[1.220s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'pythonpath')
+[1.220s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.ps1'
+[1.221s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.dsv'
+[1.221s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.sh'
+[1.222s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/bin'
+[1.222s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[1.223s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[1.224s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[1.224s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[1.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[1.225s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[1.226s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tian/Projects/claude_visualizer_ws/src/uros/micro-ROS-Agent/micro_ros_agent' with build type 'ament_cmake'
+[1.226s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tian/Projects/claude_visualizer_ws/src/uros/micro-ROS-Agent/micro_ros_agent'
+[1.227s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.227s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.232s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(drive_base_msgs)
+[1.233s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs' for CMake module files
+[1.234s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/drive_base_msgs
+[1.234s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs' for CMake config files
+[1.235s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'cmake_prefix_path')
+[1.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.ps1'
+[1.236s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.dsv'
+[1.236s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.sh'
+[1.237s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib'
+[1.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'ld_library_path_lib')
+[1.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.ps1'
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.dsv'
+[1.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.sh'
+[1.238s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/bin'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/pkgconfig/drive_base_msgs.pc'
+[1.239s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages'
+[1.239s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'pythonpath')
+[1.239s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.ps1'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.dsv'
+[1.240s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.sh'
+[1.241s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/bin'
+[1.241s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.ps1'
+[1.242s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.dsv'
+[1.243s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.sh'
+[1.244s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.bash'
+[1.244s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.zsh'
+[1.245s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/colcon-core/packages/drive_base_msgs)
+[1.246s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(drive_base_msgs)
+[1.246s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs' for CMake module files
+[1.247s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs' for CMake config files
+[1.248s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'cmake_prefix_path')
+[1.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.ps1'
+[1.249s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.dsv'
+[1.249s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/cmake_prefix_path.sh'
+[1.250s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib'
+[1.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'ld_library_path_lib')
+[1.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.ps1'
+[1.251s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.dsv'
+[1.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/ld_library_path_lib.sh'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/bin'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/pkgconfig/drive_base_msgs.pc'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages'
+[1.252s] Level 1:colcon.colcon_core.shell:create_environment_hook('drive_base_msgs', 'pythonpath')
+[1.252s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.ps1'
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.dsv'
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/hook/pythonpath.sh'
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/bin'
+[1.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.ps1'
+[1.256s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.dsv'
+[1.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.sh'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.bash'
+[1.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/drive_base_msgs/package.zsh'
+[1.258s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/share/colcon-core/packages/drive_base_msgs)
+[1.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer -- -j16 -l16
+[1.266s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent -- -j16 -l16
+[1.375s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent -- -j16 -l16
+[1.376s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent
+[1.393s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[1.393s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent' for CMake module files
+[1.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_agent
+[1.394s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent' for CMake config files
+[1.396s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[1.396s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[1.396s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[1.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[1.398s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib'
+[1.398s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[1.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[1.398s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[1.399s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/bin'
+[1.399s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[1.400s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib/python3.12/site-packages'
+[1.400s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/bin'
+[1.400s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[1.401s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[1.401s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[1.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[1.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[1.403s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[1.403s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[1.404s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent' for CMake module files
+[1.404s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent' for CMake config files
+[1.405s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[1.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[1.406s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[1.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[1.407s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib'
+[1.407s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[1.407s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[1.408s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[1.408s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[1.409s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/bin'
+[1.409s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[1.409s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib/python3.12/site-packages'
+[1.409s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/bin'
+[1.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[1.411s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[1.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[1.412s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[1.412s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[1.413s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[1.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer' returned '0': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer -- -j16 -l16
+[1.661s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer
+[1.706s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(claude_visualizer)
+[1.707s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer' for CMake module files
+[1.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer' returned '0': CMAKE_PREFIX_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_setup:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_agent/lib:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/drive_base_msgs/lib/python3.12/site-packages:/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer
+[1.708s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer' for CMake config files
+[1.708s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer', 'cmake_prefix_path')
+[1.708s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.ps1'
+[1.708s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.dsv'
+[1.709s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.sh'
+[1.709s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib'
+[1.709s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/bin'
+[1.709s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/pkgconfig/claude_visualizer.pc'
+[1.709s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages'
+[1.709s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer', 'pythonpath')
+[1.709s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.ps1'
+[1.710s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.dsv'
+[1.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.sh'
+[1.710s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/bin'
+[1.710s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.ps1'
+[1.711s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.dsv'
+[1.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.sh'
+[1.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.bash'
+[1.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.zsh'
+[1.712s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/colcon-core/packages/claude_visualizer)
+[1.712s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(claude_visualizer)
+[1.712s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer' for CMake module files
+[1.712s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer' for CMake config files
+[1.712s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer', 'cmake_prefix_path')
+[1.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.ps1'
+[1.713s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.dsv'
+[1.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/cmake_prefix_path.sh'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/bin'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/pkgconfig/claude_visualizer.pc'
+[1.713s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages'
+[1.714s] Level 1:colcon.colcon_core.shell:create_environment_hook('claude_visualizer', 'pythonpath')
+[1.714s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.ps1'
+[1.714s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.dsv'
+[1.714s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/hook/pythonpath.sh'
+[1.714s] Level 1:colcon.colcon_core.environment:checking '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/bin'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.ps1'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.dsv'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.sh'
+[1.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.bash'
+[1.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.zsh'
+[1.716s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/colcon-core/packages/claude_visualizer)
+[1.716s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.716s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.716s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.716s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.721s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.721s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.721s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.730s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.730s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tian/Projects/claude_visualizer_ws/install/local_setup.ps1'
+[1.731s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tian/Projects/claude_visualizer_ws/install/_local_setup_util_ps1.py'
+[1.732s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tian/Projects/claude_visualizer_ws/install/setup.ps1'
+[1.733s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tian/Projects/claude_visualizer_ws/install/local_setup.sh'
+[1.734s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tian/Projects/claude_visualizer_ws/install/_local_setup_util_sh.py'
+[1.734s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tian/Projects/claude_visualizer_ws/install/setup.sh'
+[1.735s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tian/Projects/claude_visualizer_ws/install/local_setup.bash'
+[1.735s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tian/Projects/claude_visualizer_ws/install/setup.bash'
+[1.736s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tian/Projects/claude_visualizer_ws/install/local_setup.zsh'
+[1.736s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tian/Projects/claude_visualizer_ws/install/setup.zsh'

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "claude_visualizer_interface__py",
+		"source" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__py"
+	}
+}

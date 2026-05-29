@@ -1,0 +1,27 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/actual_states__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/actual_states__type_support.cpp.o.d"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_raw__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_raw__type_support.cpp.o.d"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_state__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_state__type_support.cpp.o.d"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/event_trigger__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/event_trigger__type_support.cpp.o.d"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/experiment_eval__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/experiment_eval__type_support.cpp.o.d"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/srv/update_criteria__type_support.cpp.o"
+  "CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/srv/update_criteria__type_support.cpp.o.d"
+  "libclaude_visualizer_interface__rosidl_typesupport_cpp.pdb"
+  "libclaude_visualizer_interface__rosidl_typesupport_cpp.so"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/msg/actual_states__type_support.cpp"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_raw__type_support.cpp"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_state__type_support.cpp"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/msg/event_trigger__type_support.cpp"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/msg/experiment_eval__type_support.cpp"
+  "rosidl_typesupport_cpp/claude_visualizer_interface/srv/update_criteria__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from claude_visualizer_interface/srv/UpdateCriteria.srv
+// generated code does not contain a copyright notice
+
+
+module claude_visualizer_interface {
+  module srv {
+    struct UpdateCriteria_Request {
+      string criteria_json;
+    };
+    struct UpdateCriteria_Response {
+      boolean success;
+
+      string message;
+
+      string current_criteria_json;
+    };
+  };
+};

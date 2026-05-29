@@ -1,0 +1,11 @@
+{
+  "package_name": "claude_visualizer_interface",
+  "non_idl_tuples": [
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:msg/EncoderRaw.msg",
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:msg/EncoderState.msg",
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:msg/EventTrigger.msg",
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:msg/ActualStates.msg",
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:msg/ExperimentEval.msg",
+    "/home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface:srv/UpdateCriteria.srv"
+  ]
+}

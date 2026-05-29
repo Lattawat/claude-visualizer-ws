@@ -1,0 +1,50 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from claude_visualizer_interface/msg/EncoderState.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module claude_visualizer_interface {
+  module msg {
+    @verbatim (language="comment", text=
+      "Kalman-filtered kinematic estimates published by encoder_reader node." "\n"
+      "Consumers: web_visualizer node, robot_controller.py (via LSL re-pub).")
+    struct EncoderState {
+      @verbatim (language="comment", text=
+        "ROS 2 standard header (timestamp + frame_id)")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "estimated position")
+      @unit (value="rad or m depending on setup")
+      double position;
+
+      @verbatim (language="comment", text=
+        "estimated velocity")
+      @unit (value="rad/s or m/s")
+      double velocity;
+
+      @verbatim (language="comment", text=
+        "estimated acceleration")
+      @unit (value="rad/s² or m/s²")
+      double acceleration;
+
+      @verbatim (language="comment", text=
+        "Kalman filter diagnostics (optional but useful during tuning)" "\n"
+        "posterior variance — position")
+      double pos_variance;
+
+      @verbatim (language="comment", text=
+        "posterior variance — velocity")
+      double vel_variance;
+
+      @verbatim (language="comment", text=
+        "posterior variance — acceleration")
+      double acc_variance;
+
+      @verbatim (language="comment", text=
+        "Raw tick count passed through for logging / sanity checks")
+      int32 raw_ticks;
+    };
+  };
+};

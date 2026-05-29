@@ -1,0 +1,51 @@
+[100%] Built target cpp_node_test
+[100%] Built target ament_cmake_python_copy_claude_visualizer
+running egg_info
+writing claude_visualizer.egg-info/PKG-INFO
+writing dependency_links to claude_visualizer.egg-info/dependency_links.txt
+writing top-level names to claude_visualizer.egg-info/top_level.txt
+reading manifest file 'claude_visualizer.egg-info/SOURCES.txt'
+writing manifest file 'claude_visualizer.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_claude_visualizer_egg
+-- Install configuration: ""
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/pythonpath.sh
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/pythonpath.dsv
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/top_level.txt
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer-0.0.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/__init__.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer/utils.py
+Listing '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/python3.12/site-packages/claude_visualizer'...
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/mock_encoder.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/Kalman_filter.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/web_visualizer.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/mock_robot_controller.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/experiment_evaluator.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/lib/claude_visualizer/cpp_node_test
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/config
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/config/params.yaml
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/config/criteria.yaml
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/launch
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/launch/bringup.launch.py
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/style.css
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/index.html
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/web/app.js
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/package_run_dependencies/claude_visualizer
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/parent_prefix_path/claude_visualizer
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/ament_prefix_path.sh
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/path.sh
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/environment/path.dsv
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.bash
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.sh
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.zsh
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/local_setup.dsv
+-- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.dsv
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/ament_index/resource_index/packages/claude_visualizer
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/cmake/claude_visualizerConfig.cmake
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/cmake/claude_visualizerConfig-version.cmake
+-- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer/share/claude_visualizer/package.xml

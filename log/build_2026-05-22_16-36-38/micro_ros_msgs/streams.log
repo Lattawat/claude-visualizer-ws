@@ -1,0 +1,203 @@
+[0.030s] Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs -- -j16 -l16
+[0.123s] [  3%] Built target micro_ros_msgs__rosidl_generator_type_description
+[0.124s] [  3%] Built target micro_ros_msgs__rs
+[0.150s] [  3%] Built target ament_cmake_python_copy_micro_ros_msgs
+[0.175s] [  5%] Built target micro_ros_msgs__cpp
+[0.176s] [ 25%] Built target micro_ros_msgs__rosidl_generator_c
+[0.222s] [ 34%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+[0.229s] [ 43%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp
+[0.229s] [ 52%] Built target micro_ros_msgs__rosidl_typesupport_c
+[0.230s] [ 61%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+[0.230s] [ 70%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c
+[0.233s] [ 80%] Built target micro_ros_msgs__rosidl_typesupport_cpp
+[0.272s] [ 80%] Built target micro_ros_msgs
+[0.309s] [ 81%] Built target micro_ros_msgs__py
+[0.349s] [ 89%] Built target micro_ros_msgs__rosidl_generator_py
+[0.388s] [ 92%] Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c
+[0.390s] [ 96%] Built target micro_ros_msgs_s__rosidl_typesupport_c
+[0.392s] [100%] Built target micro_ros_msgs_s__rosidl_typesupport_introspection_c
+[0.498s] running egg_info
+[0.522s] writing micro_ros_msgs.egg-info/PKG-INFO
+[0.523s] writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
+[0.523s] writing top-level names to micro_ros_msgs.egg-info/top_level.txt
+[0.602s] reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[0.603s] writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+[0.664s] [100%] Built target ament_cmake_python_build_micro_ros_msgs_egg
+[0.688s] Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs -- -j16 -l16
+[0.689s] Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs
+[0.706s] -- Install configuration: ""
+[0.706s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs
+[0.707s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.json
+[0.707s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.json
+[0.707s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.json
+[0.707s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.707s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.708s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h
+[0.708s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.709s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h
+[0.709s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.709s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h
+[0.709s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h
+[0.709s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.c
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h
+[0.710s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h
+[0.711s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h
+[0.711s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__description.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__description.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__description.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.c
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h
+[0.712s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.713s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h
+[0.714s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h
+[0.714s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h
+[0.717s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so
+[0.718s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.719s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c
+[0.724s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c
+[0.725s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h
+[0.725s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.725s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so
+[0.727s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so
+[0.728s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.729s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.729s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp
+[0.730s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp
+[0.731s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp
+[0.732s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp
+[0.733s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp
+[0.733s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp
+[0.733s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp
+[0.733s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.734s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp
+[0.735s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/dds_fastrtps
+[0.735s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp
+[0.736s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp
+[0.737s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.739s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.cpp
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.cpp
+[0.740s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.cpp
+[0.741s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp
+[0.741s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp
+[0.741s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so
+[0.743s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so
+[0.744s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh
+[0.744s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv
+[0.745s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info
+[0.745s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/SOURCES.txt
+[0.745s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/dependency_links.txt
+[0.747s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/top_level.txt
+[0.747s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs-5.0.2-py3.12.egg-info/PKG-INFO
+[0.747s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs
+[0.747s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_entity.py
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_entity_s.c
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/__init__.py
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_node_s.c
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_graph_s.c
+[0.748s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_node.py
+[0.749s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg/_graph.py
+[0.749s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.749s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/__init__.py
+[0.749s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so
+[0.749s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so
+[0.750s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so
+[0.750s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c
+[0.771s] Listing '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs'...
+[0.771s] Listing '/home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/msg'...
+[0.783s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.so
+[0.784s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.so
+[0.784s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/python3.12/site-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.so
+[0.785s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so
+[0.787s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/ament_index/resource_index/rust_packages/micro_ros_msgs
+[0.787s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust
+[0.787s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src
+[0.788s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg
+[0.788s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg/rmw.rs
+[0.788s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/msg.rs
+[0.788s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/src/lib.rs
+[0.788s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/build.rs
+[0.789s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/rust/Cargo.toml
+[0.789s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl
+[0.789s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl
+[0.789s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl
+[0.789s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg
+[0.790s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg
+[0.790s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg
+[0.790s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv
+[0.791s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash
+[0.792s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh
+[0.792s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh
+[0.793s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv
+[0.793s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv
+[0.793s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs
+[0.795s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake
+[0.796s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake
+[0.796s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.796s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.797s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.798s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.798s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake
+[0.798s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[0.798s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake
+[0.799s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.799s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.799s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.799s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.800s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake
+[0.801s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[0.802s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake
+[0.802s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake
+[0.802s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake
+[0.802s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.803s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.803s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake
+[0.805s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.xml
+[0.805s] Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/micro_ros_msgs

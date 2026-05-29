@@ -1,0 +1,73 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			}
+		]
+	},
+	"id" : "claude_visualizer_interface__rs::@5c5122b29278f072cbca",
+	"name" : "claude_visualizer_interface__rs",
+	"paths" : 
+	{
+		"build" : "claude_visualizer_interface__rs",
+		"source" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__rs/CMakeFiles/claude_visualizer_interface__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/claude_visualizer_interface__rs/CMakeFiles/claude_visualizer_interface__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface/rosidl_generator_rs/claude_visualizer_interface/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

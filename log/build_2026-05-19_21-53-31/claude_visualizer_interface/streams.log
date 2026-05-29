@@ -1,0 +1,347 @@
+[0.044s] Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake /home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface -DCMAKE_INSTALL_PREFIX=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface
+[0.171s] -- The C compiler identification is GNU 13.3.0
+[0.298s] -- The CXX compiler identification is GNU 13.3.0
+[0.340s] -- Detecting C compiler ABI info
+[0.533s] -- Detecting C compiler ABI info - done
+[0.553s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.554s] -- Detecting C compile features
+[0.555s] -- Detecting C compile features - done
+[0.572s] -- Detecting CXX compiler ABI info
+[0.781s] -- Detecting CXX compiler ABI info - done
+[0.799s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.800s] -- Detecting CXX compile features
+[0.800s] -- Detecting CXX compile features - done
+[0.805s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.061s] -- Found Python3: /home/tian/Projects/claude_visualizer_ws/.venv/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.249s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.324s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.347s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.374s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.406s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.459s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.488s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.494s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.268s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[2.977s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.225s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.227s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.337s] -- Found PythonExtra: /home/tian/Projects/claude_visualizer_ws/.venv/bin/python3  
+[3.690s] -- Found Python3: /home/tian/Projects/claude_visualizer_ws/.venv/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.759s] -- Found Python3: /home/tian/Projects/claude_visualizer_ws/.venv/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.762s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.764s] -- Added test 'lint_cmake' to check CMake code style
+[3.765s] -- Added test 'xmllint' to check XML markup files
+[3.770s] -- Configuring done (3.7s)
+[3.815s] -- Generating done (0.0s)
+[3.824s] -- Build files have been written to: /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface
+[3.835s] Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake /home/tian/Projects/claude_visualizer_ws/encoder_data_publisher/extra_packages/claude_visualizer_interface -DCMAKE_INSTALL_PREFIX=/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface
+[3.836s] Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface -- -j16 -l16
+[3.883s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[3.885s] [  3%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.893s] [  3%] Built target ament_cmake_python_copy_claude_visualizer_interface
+[4.154s] running egg_info
+[4.155s] creating claude_visualizer_interface.egg-info
+[4.178s] writing claude_visualizer_interface.egg-info/PKG-INFO
+[4.179s] writing dependency_links to claude_visualizer_interface.egg-info/dependency_links.txt
+[4.179s] writing top-level names to claude_visualizer_interface.egg-info/top_level.txt
+[4.179s] writing manifest file 'claude_visualizer_interface.egg-info/SOURCES.txt'
+[4.253s] reading manifest file 'claude_visualizer_interface.egg-info/SOURCES.txt'
+[4.253s] writing manifest file 'claude_visualizer_interface.egg-info/SOURCES.txt'
+[4.316s] [  3%] Built target ament_cmake_python_build_claude_visualizer_interface_egg
+[4.419s] [  3%] Built target claude_visualizer_interface__rosidl_generator_type_description
+[4.429s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.439s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.467s] [  6%] Built target claude_visualizer_interface__rs
+[5.119s] [  6%] Built target claude_visualizer_interface__cpp
+[5.414s] [  7%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_raw__description.c.o[0m
+[5.415s] [ 10%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_state__type_support.c.o[0m
+[5.415s] [ 10%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_raw__type_support.c.o[0m
+[5.420s] [ 12%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_state__description.c.o[0m
+[5.426s] [ 13%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_raw__functions.c.o[0m
+[5.426s] [ 15%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/event_trigger__description.c.o[0m
+[5.431s] [ 16%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/actual_states__type_support.c.o[0m
+[5.435s] [ 18%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/encoder_state__functions.c.o[0m
+[5.435s] [ 20%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/event_trigger__functions.c.o[0m
+[5.445s] [ 21%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/event_trigger__type_support.c.o[0m
+[5.445s] [ 23%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/actual_states__functions.c.o[0m
+[5.445s] [ 24%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_c.dir/rosidl_generator_c/claude_visualizer_interface/msg/detail/actual_states__description.c.o[0m
+[5.532s] [ 26%] [32m[1mLinking C shared library libclaude_visualizer_interface__rosidl_generator_c.so[0m
+[5.589s] [ 26%] Built target claude_visualizer_interface__rosidl_generator_c
+[5.606s] [ 29%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.606s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.606s] [ 30%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.608s] [ 32%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.615s] [ 33%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.623s] [ 35%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[6.332s] [ 36%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/claude_visualizer_interface/msg/detail/encoder_state__type_support.c.o[0m
+[6.345s] [ 38%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/claude_visualizer_interface/msg/detail/event_trigger__type_support.c.o[0m
+[6.347s] [ 40%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/claude_visualizer_interface/msg/detail/actual_states__type_support.c.o[0m
+[6.357s] [ 41%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/claude_visualizer_interface/msg/detail/encoder_raw__type_support.c.o[0m
+[6.387s] [ 43%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/claude_visualizer_interface/msg/detail/encoder_raw__type_support.cpp.o[0m
+[6.395s] [ 44%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/claude_visualizer_interface/msg/detail/actual_states__type_support.cpp.o[0m
+[6.400s] [ 46%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/claude_visualizer_interface/msg/detail/encoder_state__type_support.cpp.o[0m
+[6.404s] [ 47%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/claude_visualizer_interface/msg/detail/event_trigger__type_support.cpp.o[0m
+[6.412s] [ 50%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_raw__type_support.cpp.o[0m
+[6.417s] [ 52%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/claude_visualizer_interface/msg/encoder_state__type_support.cpp.o[0m
+[6.417s] [ 52%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/claude_visualizer_interface/msg/encoder_raw__type_support.cpp.o[0m
+[6.419s] [ 53%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/event_trigger__type_support.cpp.o[0m
+[6.423s] [ 55%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/encoder_state__type_support.cpp.o[0m
+[6.423s] [ 56%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/claude_visualizer_interface/msg/event_trigger__type_support.cpp.o[0m
+[6.438s] [ 58%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/claude_visualizer_interface/msg/actual_states__type_support.cpp.o[0m
+[6.474s] [ 60%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/claude_visualizer_interface/msg/actual_states__type_support.cpp.o[0m
+[6.517s] [ 61%] [32m[1mLinking C shared library libclaude_visualizer_interface__rosidl_typesupport_introspection_c.so[0m
+[6.570s] [ 63%] [32m[1mLinking CXX shared library libclaude_visualizer_interface__rosidl_typesupport_c.so[0m
+[6.642s] [ 63%] Built target claude_visualizer_interface__rosidl_typesupport_introspection_c
+[6.651s] [ 66%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/claude_visualizer_interface/msg/detail/dds_fastrtps/event_trigger__type_support.cpp.o[0m
+[6.654s] [ 66%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/claude_visualizer_interface/msg/detail/dds_fastrtps/encoder_raw__type_support.cpp.o[0m
+[6.660s] [ 67%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/claude_visualizer_interface/msg/detail/dds_fastrtps/encoder_state__type_support.cpp.o[0m
+[6.669s] [ 69%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/claude_visualizer_interface/msg/detail/dds_fastrtps/actual_states__type_support.cpp.o[0m
+[6.749s] [ 69%] Built target claude_visualizer_interface__rosidl_typesupport_c
+[6.853s] [ 70%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/claude_visualizer_interface/msg/detail/encoder_raw__type_support_c.cpp.o[0m
+[6.859s] [ 72%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/claude_visualizer_interface/msg/detail/encoder_state__type_support_c.cpp.o[0m
+[6.860s] [ 73%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/claude_visualizer_interface/msg/detail/event_trigger__type_support_c.cpp.o[0m
+[6.863s] [ 75%] [32mBuilding CXX object CMakeFiles/claude_visualizer_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/claude_visualizer_interface/msg/detail/actual_states__type_support_c.cpp.o[0m
+[7.275s] [ 76%] [32m[1mLinking CXX shared library libclaude_visualizer_interface__rosidl_typesupport_introspection_cpp.so[0m
+[7.404s] [ 76%] Built target claude_visualizer_interface__rosidl_typesupport_introspection_cpp
+[7.448s] [ 78%] [32m[1mLinking CXX shared library libclaude_visualizer_interface__rosidl_typesupport_cpp.so[0m
+[7.585s] [ 78%] Built target claude_visualizer_interface__rosidl_typesupport_cpp
+[7.766s] [ 80%] [32m[1mLinking CXX shared library libclaude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.826s] [ 81%] [32m[1mLinking CXX shared library libclaude_visualizer_interface__rosidl_typesupport_fastrtps_c.so[0m
+[7.826s] [ 81%] Built target claude_visualizer_interface__rosidl_typesupport_fastrtps_cpp
+[7.887s] [ 81%] Built target claude_visualizer_interface__rosidl_typesupport_fastrtps_c
+[7.908s] [ 81%] Built target claude_visualizer_interface
+[7.927s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[8.525s] [ 83%] Built target claude_visualizer_interface__py
+[8.547s] [ 89%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_py.dir/rosidl_generator_py/claude_visualizer_interface/msg/_actual_states_s.c.o[0m
+[8.547s] [ 89%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_py.dir/rosidl_generator_py/claude_visualizer_interface/msg/_encoder_state_s.c.o[0m
+[8.547s] [ 89%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_py.dir/rosidl_generator_py/claude_visualizer_interface/msg/_event_trigger_s.c.o[0m
+[8.547s] [ 89%] [32mBuilding C object CMakeFiles/claude_visualizer_interface__rosidl_generator_py.dir/rosidl_generator_py/claude_visualizer_interface/msg/_encoder_raw_s.c.o[0m
+[8.648s] [ 90%] [32m[1mLinking C shared library libclaude_visualizer_interface__rosidl_generator_py.so[0m
+[8.688s] [ 90%] Built target claude_visualizer_interface__rosidl_generator_py
+[8.707s] [ 95%] [32mBuilding C object CMakeFiles/claude_visualizer_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[8.707s] [ 95%] [32mBuilding C object CMakeFiles/claude_visualizer_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[8.707s] [ 95%] [32mBuilding C object CMakeFiles/claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[8.789s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_introspection_c.so[0m
+[8.789s] [ 98%] [32m[1mLinking C shared module rosidl_generator_py/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_c.so[0m
+[8.792s] [100%] [32m[1mLinking C shared module rosidl_generator_py/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c.so[0m
+[8.817s] [100%] Built target claude_visualizer_interface_s__rosidl_typesupport_introspection_c
+[8.817s] [100%] Built target claude_visualizer_interface_s__rosidl_typesupport_c
+[8.823s] [100%] Built target claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c
+[8.834s] Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --build /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface -- -j16 -l16
+[8.837s] Invoking command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface
+[8.844s] -- Install configuration: ""
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/ament_index/resource_index/rosidl_interfaces/claude_visualizer_interface
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderRaw.json
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderState.json
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EventTrigger.json
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/ActualStates.json
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/rosidl_generator_c__visibility_control.h
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/event_trigger.h
+[8.845s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/encoder_state.h
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/actual_states.h
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/encoder_raw.h
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__struct.h
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__type_support.c
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__functions.c
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__type_support.c
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__functions.h
+[8.846s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__functions.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__struct.h
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__description.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__type_support.h
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__functions.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__type_support.h
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__description.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__type_support.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__type_support.h
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__functions.c
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__functions.h
+[8.847s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__struct.h
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__type_support.h
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__type_support.c
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__functions.h
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__struct.h
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__functions.h
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__description.c
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__description.c
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/library_path.sh
+[8.848s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/library_path.dsv
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_generator_c.so
+[8.849s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_generator_c.so" to ""
+[8.849s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.849s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.849s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__rosidl_typesupport_fastrtps_c.h
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__rosidl_typesupport_fastrtps_c.h
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__rosidl_typesupport_fastrtps_c.h
+[8.849s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__rosidl_typesupport_fastrtps_c.h
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_fastrtps_c.so
+[8.850s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[8.850s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.850s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/actual_states.hpp
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/event_trigger.hpp
+[8.850s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__builder.hpp
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__traits.hpp
+[8.850s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__type_support.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__struct.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__struct.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__builder.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__traits.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__type_support.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__builder.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__struct.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__struct.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__traits.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__builder.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__type_support.hpp
+[8.851s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__traits.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__type_support.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/encoder_state.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/encoder_raw.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.852s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.852s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.852s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/dds_fastrtps
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__rosidl_typesupport_fastrtps_cpp.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__rosidl_typesupport_fastrtps_cpp.hpp
+[8.852s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__rosidl_typesupport_fastrtps_cpp.hpp
+[8.853s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__rosidl_typesupport_fastrtps_cpp.hpp
+[8.853s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.so
+[8.853s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[8.853s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.853s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.853s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.853s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__type_support.c
+[8.853s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__type_support.c
+[8.853s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__rosidl_typesupport_introspection_c.h
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__rosidl_typesupport_introspection_c.h
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__rosidl_typesupport_introspection_c.h
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__type_support.c
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__rosidl_typesupport_introspection_c.h
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__type_support.c
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_introspection_c.so
+[8.854s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_introspection_c.so" to ""
+[8.854s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_c.so
+[8.855s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_c.so" to ""
+[8.855s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface
+[8.855s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg
+[8.855s] -- Up-to-date: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__type_support.cpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__rosidl_typesupport_introspection_cpp.hpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__rosidl_typesupport_introspection_cpp.hpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__rosidl_typesupport_introspection_cpp.hpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_raw__type_support.cpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/event_trigger__type_support.cpp
+[8.855s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/actual_states__rosidl_typesupport_introspection_cpp.hpp
+[8.856s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/include/claude_visualizer_interface/claude_visualizer_interface/msg/detail/encoder_state__type_support.cpp
+[8.856s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_introspection_cpp.so
+[8.856s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[8.856s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_cpp.so
+[8.856s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_typesupport_cpp.so" to ""
+[8.856s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/pythonpath.sh
+[8.856s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/pythonpath.dsv
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface-0.0.0-py3.12.egg-info
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface-0.0.0-py3.12.egg-info/top_level.txt
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface-0.0.0-py3.12.egg-info/PKG-INFO
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_raw_s.c
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/__init__.py
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_raw.py
+[8.857s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_actual_states.py
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_state.py
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_actual_states_s.c
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_event_trigger.py
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_state_s.c
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_event_trigger_s.c
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_c.so
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/__init__.py
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_c.c
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c.so
+[8.858s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.859s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_introspection_c.so
+[8.859s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/_claude_visualizer_interface_s.ep.rosidl_typesupport_introspection_c.c
+[8.889s] Listing '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface'...
+[8.889s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/__init__.py'...
+[8.890s] Listing '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg'...
+[8.890s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/__init__.py'...
+[8.890s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_actual_states.py'...
+[8.890s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_raw.py'...
+[8.890s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_encoder_state.py'...
+[8.890s] Compiling '/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/msg/_event_trigger.py'...
+[8.894s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c.so
+[8.895s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_fastrtps_c.so" to ""
+[8.895s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_introspection_c.so
+[8.895s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_introspection_c.so" to ""
+[8.896s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_c.so
+[8.896s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/python3.12/site-packages/claude_visualizer_interface/claude_visualizer_interface_s__rosidl_typesupport_c.so" to ""
+[8.896s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_generator_py.so
+[8.896s] -- Set non-toolchain portion of runtime path of "/home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/lib/libclaude_visualizer_interface__rosidl_generator_py.so" to ""
+[8.896s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/ament_index/resource_index/rust_packages/claude_visualizer_interface
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/src
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/src/msg
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/src/msg/rmw.rs
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/src/msg.rs
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/src/lib.rs
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/build.rs
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/rust/Cargo.toml
+[8.897s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderRaw.idl
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderState.idl
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EventTrigger.idl
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/ActualStates.idl
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderRaw.msg
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EncoderState.msg
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/EventTrigger.msg
+[8.898s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/msg/ActualStates.msg
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/ament_index/resource_index/package_run_dependencies/claude_visualizer_interface
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/ament_index/resource_index/parent_prefix_path/claude_visualizer_interface
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/ament_prefix_path.sh
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/ament_prefix_path.dsv
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/path.sh
+[8.899s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/environment/path.dsv
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/local_setup.bash
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/local_setup.sh
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/local_setup.zsh
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/local_setup.dsv
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.dsv
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/ament_index/resource_index/packages/claude_visualizer_interface
+[8.900s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_generator_cExport.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_generator_cExport-noconfig.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_generator_cppExport.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[8.901s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_introspection_cExport.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_cExport.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_cExport-noconfig.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_introspection_cppExport.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_cppExport.cmake
+[8.902s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[8.903s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_generator_pyExport.cmake
+[8.903s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/export_claude_visualizer_interface__rosidl_generator_pyExport-noconfig.cmake
+[8.903s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/rosidl_cmake-extras.cmake
+[8.903s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.903s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.904s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[8.904s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/ament_cmake_export_targets-extras.cmake
+[8.904s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[8.904s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[8.904s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interfaceConfig.cmake
+[8.905s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/cmake/claude_visualizer_interfaceConfig-version.cmake
+[8.905s] -- Installing: /home/tian/Projects/claude_visualizer_ws/install/claude_visualizer_interface/share/claude_visualizer_interface/package.xml
+[8.907s] Invoked command in '/home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(.venv) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ VIRTUAL_ENV_PROMPT=(.venv) /usr/bin/cmake --install /home/tian/Projects/claude_visualizer_ws/build/claude_visualizer_interface
