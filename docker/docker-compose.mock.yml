@@ -38,7 +38,7 @@ services:
       - CYCLONEDDS_URI=file:///ros2_ws/docker/cyclone_bridge.xml
     stdin_open: true
     tty: true
-    command: ros2 run claude_visualizer mock_robot_controller
+    command: ros2 run claude_visualizer mock_robot_controller.py
     depends_on:
       - ros_nodes
 
