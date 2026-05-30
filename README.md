@@ -64,10 +64,11 @@ docker compose version
 2. Download and install **usbipd-win** from https://github.com/dorssel/usbipd-win/releases
    - This is needed to pass the Teensy USB into the WSL2 environment
 3. Open **Docker Desktop** → Settings → Resources → WSL Integration → enable your Ubuntu distro → Apply & Restart
+4. Download Ubuntu application from Microsoft Store, this will act as a VM with a Linux file system. 
 
-All commands in this guide are run inside the **Ubuntu WSL2 terminal** (not PowerShell), unless stated otherwise.
+All commands in this guide are run inside the **Ubuntu Ubuntu WSL2 terminal (Open from Ubuntu app, downloaded in step 4, in Windows not a powershell)**, unless stated otherwise.
 
-Verify (inside WSL2 terminal):
+Verify (inside Ubuntu Ubuntu WSL2 terminal):
 ```bash
 docker --version
 docker compose version
@@ -130,7 +131,7 @@ usbipd bind --busid 2-3
 usbipd attach --wsl --busid 2-3
 ```
 
-Then in WSL2 terminal, confirm it's visible:
+Then in Ubuntu WSL2 terminal, confirm it's visible:
 ```bash
 ls /dev/ttyACM*
 # Should show: /dev/ttyACM0
@@ -138,7 +139,8 @@ ls /dev/ttyACM*
 
 ---
 
-## 4. Running — Linux (Hardware Mode)
+## 4. Running — Hardware Mode (Regular mode, with Teensy)
+### On Linux
 
 Make sure the Teensy is plugged in and visible at the device path in your `.env` file.
 
@@ -183,7 +185,7 @@ docker compose down
 
 ---
 
-## 5. Running — Windows WSL2 (Hardware Mode)
+### On Windows WSL2
 
 Uses a separate compose file (`docker-compose.windows.yml`) with bridge networking and published ports — required because Docker Desktop does not support `network_mode: host` on Windows.
 
@@ -206,7 +208,7 @@ Open your browser at **http://127.0.0.1:8000** (not `localhost`)
 
 ### Send experiment commands
 
-In a separate WSL2 terminal:
+In a separate Ubuntu WSL2 terminal:
 ```bash
 docker compose -f docker-compose.windows.yml run --rm -it ros_nodes ros2 run claude_visualizer mock_robot_controller.py
 ```
@@ -294,6 +296,35 @@ Edit `docker/.env` to change settings:
 | `ROS_DOMAIN_ID` | `0` | ROS 2 DDS domain. Change if multiple ROS 2 systems share the same network |
 
 Experiment pass/fail criteria are configured live from the browser **CRITERIA tab** — no file editing needed.
+
+### How to change ROS_DOMAIN_ID from the Ubuntu Ubuntu WSL2 terminal
+
+`nano` is a simple text editor built into the Ubuntu terminal — no installation needed. It lets you open and edit files directly in the terminal without a graphical interface.
+
+```bash
+cd claude_visualizer_ws/docker
+nano .env
+```
+
+Inside nano, use the arrow keys on the keyboard to navigate to the line `ROS_DOMAIN_ID=0` and change the number (any value 0–232).
+
+Save and exit:
+- **Ctrl+O** → press **Enter** (saves the file)
+- **Ctrl+X** (exits nano)
+
+Then restart the containers to apply the new value:
+```bash
+# Linux
+docker compose down && docker compose up -d
+
+# Windows
+docker compose -f docker-compose.windows.yml down && docker compose -f docker-compose.windows.yml up -d
+
+# Mock mode
+docker compose -f docker-compose.mock.yml down && docker compose -f docker-compose.mock.yml up
+```
+
+> **Important:** All machines running the system at the same time must use the **same `ROS_DOMAIN_ID`** value, or the nodes on different machines won't discover each other on the network.
 
 ---
 
