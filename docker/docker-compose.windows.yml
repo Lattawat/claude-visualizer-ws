@@ -32,6 +32,7 @@ services:
       - RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
       - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
       - CYCLONEDDS_URI=file:///ros2_ws/docker/cyclone_bridge.xml
+      - LSL_WINDOWS_HOST_AUTO=true
     ports:
       - "8000:8000"
       - "9090:9090"
