@@ -465,9 +465,9 @@ class WebVisualizerNode(Node):
                 msg.actual_acceleration = float(sample[2])
                 self._actual_states_pub.publish(msg)
                 # No _broadcast here — the ROS subscription callback handles it.
-                self.get_logger().info(
-                    f"[ActualStates]: position={msg.actual_position} | velocity={msg.actual_velocity} | acceleration={msg.actual_acceleration}"
-                )
+                # self.get_logger().info(
+                #     f"[ActualStates]: position={msg.actual_position} | velocity={msg.actual_velocity} | acceleration={msg.actual_acceleration}"
+                # )
 
     # ── Flow 3: LSL inlet "EventTrigger" → /event_trigger + WS ──────────────
 

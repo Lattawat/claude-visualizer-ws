@@ -795,6 +795,9 @@
         plots.zoomPos.setData([zoom.time, applyPos(zoom.est_pos, 0, pScale), applyPos(zoom.act_pos, 0, pScale)]);
         plots.zoomVel.setData([zoom.time, zoom.est_vel, zoom.act_vel]);
         plots.zoomAcc.setData([zoom.time, zoom.est_acc, zoom.act_acc]);
+        zoomedPlots.add(plots.zoomPos);
+        zoomedPlots.add(plots.zoomVel);
+        zoomedPlots.add(plots.zoomAcc);
 
         document.getElementById("zoom-range").textContent =
             `${(t0Raw - ref).toFixed(2)}s — ${(t1Raw - ref).toFixed(2)}s`;
@@ -911,10 +914,28 @@
     });
 
     document.getElementById("btn-reset-zoom").addEventListener("click", () => {
+        zoomedPlots.delete(plots.zoomPos);
+        zoomedPlots.delete(plots.zoomVel);
+        zoomedPlots.delete(plots.zoomAcc);
         const pScale = posScale("profile");
         plots.zoomPos.setData([zoom.time, applyPos(zoom.est_pos, 0, pScale), applyPos(zoom.act_pos, 0, pScale)]);
         plots.zoomVel.setData([zoom.time, zoom.est_vel, zoom.act_vel]);
         plots.zoomAcc.setData([zoom.time, zoom.est_acc, zoom.act_acc]);
+    });
+
+    document.getElementById("btn-reset-profile").addEventListener("click", () => {
+        zoomedPlots.delete(plots.profilePos);
+        zoomedPlots.delete(plots.profileVel);
+        zoomedPlots.delete(plots.profileAcc);
+        const pScale = posScale("profile");
+        const targetData = profile.time.map(() =>
+            state.targetRef != null ? (state.targetRef - state.estZeroRad) * pScale : null);
+        plots.profilePos.setData([profile.time,
+            applyPos(profile.est_pos, 0, pScale),
+            applyPos(profile.act_pos, 0, pScale),
+            targetData]);
+        plots.profileVel.setData([profile.time, profile.est_vel, profile.act_vel]);
+        plots.profileAcc.setData([profile.time, profile.est_acc, profile.act_acc]);
     });
 
     document.getElementById("btn-clear").addEventListener("click", () => {
